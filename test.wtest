@@ -1,0 +1,10 @@
+import empleados.*
+
+describe "Test General"{
+    test "Plante Inicial" {
+        balgorria.vender(500)
+        balgorria.vender(300)
+        assert.equals(0, balgorria.sueldo())
+    }
+
+}
