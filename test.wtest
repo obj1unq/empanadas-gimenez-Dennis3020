@@ -1,10 +1,19 @@
 import empleados.*
 
-describe "Test General"{
-    test "Plante Inicial" {
+describe "Venta de empanadas"{
+    test "Organizar sueldos" {
         balgorria.vender(500)
+        galvan.nuevoSueldo(20000)
+        assert.equals(7500, balgorria.sueldo())
+        gimenez.pagarSueldo(balgorria)
+        gimenez.pagarSueldo(galvan)
+        assert.equals(272500, gimenez.fondoAtual())
+    }
+    test "Organizar sueldos 2" {
+        balgorria.vender(500)
+        assert.equals(7500, balgorria.sueldo())
         balgorria.vender(300)
-        assert.equals(0, balgorria.sueldo())
+        assert.equals(12000, balgorria.sueldo())
     }
 
 }
